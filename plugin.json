@@ -1,0 +1,11 @@
+{
+  "id": "fingerprint-diagnostic",
+  "name": "Fingerprint Diagnostic",
+  "version": "0.6.2",
+  "description": "Compare fingerprint components in normal and modified temporary Electron windows.",
+  "minCore": "1.2.8",
+  "main": "index.js",
+  "tab": "Fingerprint Diagnostic",
+  "defaultEnabled": false,
+  "settings": {}
+}

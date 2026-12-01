@@ -39,6 +39,11 @@ unsigned plugins may require reducing plugin security; review the code first.
 
 ## Installation
 
+Get ZSB Hub from the [Hub download repository](https://github.com/GothGirlZSB/zsb-hub-releases)
+and its [latest release](https://github.com/GothGirlZSB/zsb-hub-releases/releases/latest).
+Follow the host's installation instructions before importing the plugin.
+Availability of a Hub release does not establish this prototype's compatibility.
+
 Download the named plugin ZIP from
 [Releases](https://github.com/roczek/zsb-fingerprint-diagnostic/releases), then
 use **Plugins → Custom plugins → Import .zip** in ZSB Hub. The manifest declares

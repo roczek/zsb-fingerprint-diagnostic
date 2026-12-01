@@ -1,6 +1,6 @@
 {
   "name": "zsb-fingerprint-diagnostic",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "private": true,
   "description": "Compare fingerprint components in temporary Electron sessions",
   "license": "MIT",
@@ -8,6 +8,10 @@
   "scripts": {
     "check": "node scripts/check.js",
     "test": "node --test test-regressions.js",
+    "test:electron": "node scripts/test-electron.js",
     "package": "node scripts/package.js"
+  },
+  "devDependencies": {
+    "electron": "45.5.0"
   }
 }

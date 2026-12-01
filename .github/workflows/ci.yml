@@ -19,4 +19,11 @@ jobs:
           node-version: '24'
       - run: npm run check
       - run: npm test
+      - run: npm ci
+      - name: Electron integration (Windows)
+        if: runner.os == 'Windows'
+        run: npm run test:electron
+      - name: Electron integration (Linux)
+        if: runner.os == 'Linux'
+        run: xvfb-run -a npm run test:electron
       - run: npm run package

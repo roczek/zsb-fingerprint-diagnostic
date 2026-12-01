@@ -1,0 +1,30 @@
+name: Bug or compatibility report
+description: Share a reproducible result from the plugin or test harness.
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Environment
+      description: Plugin, Hub (if used), Electron, and operating-system versions.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Which action or test command did you run? For restart stability, did you restart Hub?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Include displayed component names or error categories, rather than raw visitor IDs.
+    validations:
+      required: true

@@ -39,6 +39,10 @@ unsigned plugins may require reducing plugin security; review the code first.
 
 ## Installation
 
+ZSB Hub is currently in **closed beta**. These plugins are intended for existing
+beta participants; arrange Hub access with the beta organizer.
+[Testing and contributing without Hub access](https://github.com/roczek/roczek/blob/main/BETA-TESTING.md).
+
 Get ZSB Hub from the [Hub download repository](https://github.com/GothGirlZSB/zsb-hub-releases)
 and its [latest release](https://github.com/GothGirlZSB/zsb-hub-releases/releases/latest).
 Follow the host's installation instructions before importing the plugin.

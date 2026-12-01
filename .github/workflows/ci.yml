@@ -9,17 +9,26 @@ permissions:
 jobs:
   test:
     strategy:
+      fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.1.0
         with:
           node-version: '24'
       - run: npm run check
       - run: npm test
       - run: npm ci
+      - name: Configure Chromium sandbox helper (Linux runner)
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          node -e "require('electron')"
+          sandbox="$(node -p "require('path').join(require('path').dirname(require('electron')), 'chrome-sandbox')")"
+          sudo chown root:root "$sandbox"
+          sudo chmod 4755 "$sandbox"
       - name: Electron integration (Windows)
         if: runner.os == 'Windows'
         run: npm run test:electron

@@ -58,3 +58,7 @@ run the command directly; headless environments need Xvfb:
 ```sh
 xvfb-run -a npm run test:electron
 ```
+
+Linux also needs a working Chromium sandbox. The disposable GitHub runner
+configures the downloaded `chrome-sandbox` helper with its required root
+ownership and setuid mode. The test does not use `--no-sandbox`.
